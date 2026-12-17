@@ -1,5 +1,5 @@
-﻿# PostTuck — Public Version History
+﻿# XSift — Public Version History
 
-This repository publishes PostTuck version information and release notes only. It does not contain extension source code or downloadable extension packages.
+This repository publishes XSift version information, release notes, and public issue tracking. It does not contain extension source code or downloadable extension packages.
 
-PostTuck is distributed and updated through the [Chrome Web Store](https://chromewebstore.google.com/). See the [version history](CHANGELOG.md) and [Privacy Policy](PRIVACY.md).
+XSift is distributed and updated through the [Chrome Web Store](https://chromewebstore.google.com/) and [Firefox Add-ons (AMO)](https://addons.mozilla.org/). See the [version history](CHANGELOG.md) and [Privacy Policy](PRIVACY.md).
