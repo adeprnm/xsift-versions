@@ -2,6 +2,11 @@
 
 All notable releases of **XSift** are documented here.
 
+## v1.0.1 — 2026-12-18
+
+- **Reliable 1-Click Likes Transition on X History (`/i/history`):** Switch directly from Bookmarks to the **Likes** tab in-page without an unnecessary reload, paired with a reload-safe `tabs.onUpdated` handler, multi-step fallback timers (`2.5s`, `5.5s`, `9.5s`), and a bubbling click fallback so Step 2 (Likes) reliably starts and auto-scrolls.
+- **Cleaner Local-Only Dashboard:** Removed the legacy GitHub Releases update banner and `api.github.com` host permission; Chrome Web Store and Firefox Add-ons handle extension updates automatically.
+
 ## v1.0.0 — 2026-12-17
 
 - **Timeline View (Pro):** Browse saved posts chronologically grouped by **Tweet Date** with a sticky right-hand vertical date scrubber on desktop (collapsing to a compact `Jump date` picker on narrow/mobile screens) across both the extension and `app.xsift.pro`.

@@ -25,7 +25,6 @@ XSift only uses the following network services when the corresponding feature is
 - **Link preservation:** If you enable Reserve Links, selected post and external URLs are sent to the configured XSift Cloud Worker to retrieve link metadata, article text, redirects, or archive information.
 - **Google Sheets:** If you configure Google Sheets sync, XSift sends and reads your selected data through the Google Apps Script Web App URL that you provide. That Web App and Google Drive are controlled by you and are subject to Google's policies and your Apps Script configuration.
 - **License verification and checkout:** If you activate Pro, the license key is sent to the XSift licensing service for verification. If you choose to purchase Pro, checkout is provided by the configured payment provider and is subject to that provider's policies.
-- **Update checking:** The dashboard may check the GitHub Releases API for the latest published release. GitHub receives the request and standard technical metadata.
 
 XSift does not use the saved data for advertising, does not sell it, and does not include an analytics or advertising SDK.
 
@@ -36,7 +35,7 @@ The extension requests permissions needed to:
 - Store the vault locally and support large local collections.
 - Inspect the active X tab and communicate with X tabs.
 - Open background tabs for collection and enrichment workflows.
-- Fetch the optional X, Google Apps Script, cloud relay, licensing, and update-check services described above.
+- Fetch the optional X, Google Apps Script, cloud relay, and licensing services described above.
 
 The extension does not request passwords, cookies, browsing history, or access to unrelated websites.
 
