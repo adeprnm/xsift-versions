@@ -2,6 +2,17 @@
 
 All notable releases of **XSift** are documented here.
 
+## v1.0.6 — 2026-12-20
+
+- **Fixed End-of-Bookmarks Auto-Scroll Loop (Firefox & Chrome):** Tracked high-water `maxScrollYReached` and `maxScrollHeightReached` and waited for smooth-scroll nudges to settle so reaching the bottom of Bookmarks/Likes stops cleanly (~9s idle threshold) and transitions straight to Likes instead of resetting on Firefox's slower smooth-scroll animation.
+- **Expanded Core Regression Suite:** Upgraded to 70 automated checks including a live VM test for Firefox-style delayed smooth scroll + end-of-list termination and AMO guardrails.
+
+## v1.0.5 — 2026-12-19
+
+- **Polished Settings & Plan UI (Desktop + Mobile PWA):** Improved Settings spacing, typography, custom `18×18px` rounded-square checkboxes, aligned **Free vs Pro** comparison columns with purple crown **PRO** badge and Timeline View row, renamed primary backup CTA to **Imports & Backups**, and enforced strict `[hidden]` visibility rules.
+- **Mobile PWA Timeline View & Native Touch Polish (`app.xsift.pro`):** Added a fixed `36×36px` icon-only **Cards | Timeline** switcher, `100dvh` / `interactive-widget=resizes-content` layout fixes, `16px` coarse-pointer inputs (preventing iOS zoom), and fine-pointer gated hover states.
+- **Automated Core Regression Verification:** Added a 66-check syntax, CSP, DOM-binding, CSS-guardrail, and live VM smoke-test suite protecting 1-Click X `/i/history` collection, unfocused smooth auto-scroll, and real-time click auto-save.
+
 ## v1.0.1 — 2026-12-18
 
 - **Reliable 1-Click Likes Transition on X History (`/i/history`):** Switch directly from Bookmarks to the **Likes** tab in-page without an unnecessary reload, paired with a reload-safe `tabs.onUpdated` handler, multi-step fallback timers (`2.5s`, `5.5s`, `9.5s`), and a bubbling click fallback so Step 2 (Likes) reliably starts and auto-scrolls.
