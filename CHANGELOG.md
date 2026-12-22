@@ -2,6 +2,21 @@
 
 All notable releases of **XSift** are documented here.
 
+## v1.0.73 — 2026-12-22
+
+- **Bulletproof Bookmarks-to-Likes Handoff:** Verified in-page Likes tab switching on X History with pointer + mouse dispatch, added a hard-navigation fallback (`location.assign`) when X's in-page tab switch doesn't fire, required `findHistoryTab('likes')` to exist before attempting in-page switch, and reset Firefox background-tab wake between Step 1 and Step 2.
+- **No Double Overlay on Collector Tab:** Removed `#xsift-job-toast-root` immediately when the collector HUD mounts so the floating background toast and collector HUD never stack.
+
+## v1.0.71 / v1.0.72 — 2026-12-22
+
+- **Reliable Bookmarks-to-Likes Handoff:** Prevented lazy-loaded tweet image height jitter from resetting idle detection and added a 1-time `SAVE_ITEMS` retry on transient MV3 service worker channel closes.
+- **Firefox Background-Tab Hydration Fix:** Wakes Firefox background collector tabs briefly for 1 paint frame so X's React SPA hydrates automatically.
+
+## v1.0.7 — 2026-12-20
+
+- **Quiet Background Sync & On-Screen Progress Toast:** 1-Click Bookmarks & Likes collection runs in a quiet background tab with a live floating progress toast on your active screen.
+- **Cross-Browser Instant Cloud Vault Sync (Chrome ↔ Firefox ↔ Mobile):** Added **Connect Existing Vault** and automatic 2-way Cloud Vault pull on Dashboard open.
+
 ## v1.0.6 — 2026-12-20
 
 - **Fixed End-of-Bookmarks Auto-Scroll Loop (Firefox & Chrome):** Tracked high-water `maxScrollYReached` and `maxScrollHeightReached` and waited for smooth-scroll nudges to settle so reaching the bottom of Bookmarks/Likes stops cleanly (~9s idle threshold) and transitions straight to Likes instead of resetting on Firefox's slower smooth-scroll animation.
